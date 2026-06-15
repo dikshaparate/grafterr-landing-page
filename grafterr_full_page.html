@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Grafterr</title>
+
+<link rel="stylesheet" href="./assets/css/grafterr.css" />
+
+
+<!-- Font Awesome 6 CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav>
+  <div class="nav-logo">Grafterr</div>
+  <ul class="nav-links">
+    <li><a href="#"> Home</a></li>
+    <li><a href="#">Features</a></li>
+    <li><a href="#"> Products</a></li>
+    <li><a href="#">Pricing</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+  <button class="nav-cta">
+    <i class="fa-solid fa-arrow-right-to-bracket"></i> Get Started
+  </button>
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#">Home</a>
+  <a href="#">Features</a>
+  <a href="#">Products</a>
+  <a href="#">Pricing</a>
+  <a href="#">Contact</a>
+</div>
+
+<!-- ===== HERO ===== -->
+<section class="hero-section">
+  <div class="hero-deco hero-deco1"></div>
+  <div class="hero-deco hero-deco2"></div>
+  <div class="hero-deco hero-deco3"></div>
+  <h1 id="hero-title"></h1>
+  <h2 id="hero-subtitle"></h2>
+  <p id="hero-description"></p>
+  <button class="hero-btn" id="hero-btn"></button>
+</section>
+
+<!-- ===== SEC1 ===== -->
+<div class="sec1">
+  <h5>More ways <span>Grafterr</span> can help you <br> grow your business</h5>
+  <p>An award-winning, end-to-end restaurant technology & payments platform, designed to streamline food service and automate complex venue operations</p>
+</div>
+
+<!-- ===== FEATURES ===== -->
+<section class="features-section">
+  <h3>Why Grafterr</h3>
+  <h2>Everything you need to run your venue</h2>
+  <div class="features-grid" id="features-grid"></div>
+</section>
+
+<!-- ===== PRODUCTS / CAROUSEL ===== -->
+<section class="sec2">
+  <div class="carousel-wrap">
+    <div class="product-track-outer">
+      <div class="product-track" id="product-track"></div>
+    </div>
+    <div class="slider-btn">
+      <button class="swiper-btn" onclick="slideCarousel(-1)">
+        <i class="fa-solid fa-arrow-left"></i>
+      </button>
+      <button class="swiper-btn" onclick="slideCarousel(1)">
+        <i class="fa-solid fa-arrow-right"></i>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="cta-section">
+  <div class="cta-deco cta-deco1"></div>
+  <div class="cta-deco cta-deco2"></div>
+  <h2>Ready to transform your restaurant?</h2>
+  <p>Join thousands of venues already using Grafterr to power their operations and grow revenue.</p>
+  <button class="cta-btn">
+    <i class="fa-solid fa-bolt"></i> Get Started Free
+  </button>
+ 
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="foot-logo">Grafterr</div>
+  <p>&copy; 2024 Grafterr. All rights reserved.</p>
+  <div class="foot-links">
+    <a href="#"><i class="fa-solid fa-shield"></i> Privacy</a>
+    <a href="#"><i class="fa-solid fa-file-lines"></i> Terms</a>
+    <a href="#"><i class="fa-solid fa-headset"></i> Support</a>
+  </div>
+</footer>
+
+<!-- main.js — fetches data.json & renders everything -->
+<script src="./assets/js/grafter.js"></script>
+
+</body>
+</html>

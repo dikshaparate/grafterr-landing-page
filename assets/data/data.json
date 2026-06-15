@@ -1,0 +1,24 @@
+{
+  "hero": {
+    "title": "Looking for a new ",
+    "subtitle": "technology provider?",
+    "description": "Explore our success stories to see how businesses like yours have transformed with Grafterr's technology.",
+    "btnText": "Learn more"
+  },
+  "features": [
+    { "faIcon": "fa-solid fa-cash-register", "title": "POS System",       "desc": "Fast, intuitive point-of-sale built for modern restaurants and venues." },
+    { "faIcon": "fa-solid fa-chart-line",    "title": "Analytics",        "desc": "Real-time dashboards to track revenue, orders, and staff performance." },
+    { "faIcon": "fa-solid fa-credit-card",   "title": "Payments",         "desc": "Accept every payment method with next-day settlement and low fees." },
+    { "faIcon": "fa-solid fa-boxes-stacked", "title": "Inventory",        "desc": "Automated stock tracking and supplier ordering in one place." },
+    { "faIcon": "fa-solid fa-motorcycle",    "title": "Delivery",         "desc": "Integrated delivery management and third-party platform sync." },
+    { "faIcon": "fa-solid fa-users",         "title": "Staff Management", "desc": "Scheduling, payroll, and performance tools for your whole team." }
+  ],
+  "products": [
+    { "title": "Point of sale",      "img": "./assets/images/img2.png", "bg": "linear-gradient(135deg,#667eea,#764ba2)", "tag": "Hardware",   "tagIcon": "fa-solid fa-microchip"    },
+    { "title": "Self-service","img": "./assets/images/img1.png", "bg": "linear-gradient(135deg,#f093fb,#f5576c)", "tag": "Software",   "tagIcon": "fa-solid fa-globe"        },
+    { "title": "Kitchen management",  "img": "./assets/images/img3.png", "bg": "linear-gradient(135deg,#4facfe,#00f2fe)", "tag": "Hardware",   "tagIcon": "fa-solid fa-display"      },
+    { "title": "Point of sale",      "img": "./assets/images/img2.png", "bg": "linear-gradient(135deg,#667eea,#764ba2)", "tag": "Hardware",   "tagIcon": "fa-solid fa-microchip"    },
+    { "title": "Self-service","img": "./assets/images/img1.png", "bg": "linear-gradient(135deg,#f093fb,#f5576c)", "tag": "Software",   "tagIcon": "fa-solid fa-globe"        },
+    { "title": "Kitchen management",  "img": "./assets/images/img3.png", "bg": "linear-gradient(135deg,#4facfe,#00f2fe)", "tag": "Hardware",   "tagIcon": "fa-solid fa-display"      }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+    "hero": {
+        "title": "Looking for a new",
+        "subtitle": "technology provider?",
+        "description": "Explore our success stories to see how businesses like yours have transformed with Grafterr's technology.",
+        "button": "Learn more"
+    },
+
+    "features": {
+        "title": "More ways Grafterr can help you grow your business",
+        "description": "An award-winning, end-to-end restaurant technology & payments platform",
+
+        "products": [
+
+            {
+                "name": "Point of sale",
+                "class": "box1"
+            },
+
+            {
+                "name": "Self-service",
+                "class": "box2"
+            },
+
+            {
+                "name": "Kitchen management",
+                "class": "box3"
+            },
+
+            {
+                "name": "Point of sale",
+                "class": "box1"
+            }
+
+        ]
+    }
+}
